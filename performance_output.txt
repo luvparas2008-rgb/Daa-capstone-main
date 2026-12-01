@@ -1,0 +1,9 @@
+PHASE 5 | Performance testing (median of 3 runs, ms)
+Orders Nodes Capacity     Sort       DP  Dijkstra      TSP  Check
+    10     5       20   0.0127   0.0408    0.0185   0.0050  PASS
+    50    10      100   0.0815   0.8657    0.0802   0.0205  PASS
+   100    20      200   0.1935   4.5515    0.4080   0.0323  PASS
+   200    40      400   0.4237  16.1285    1.5501   0.0983  PASS
+   500   100     1000   1.1302 118.1360   11.5443   0.5973  PASS
+Runtime chart saved: runtime_comparison.png
+All correctness checks passed.
